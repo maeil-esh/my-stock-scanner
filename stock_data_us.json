@@ -7,7 +7,7 @@
             "name": "Avis Budget Group, Inc.",
             "code": "CAR",
             "company_summary": "Avis Budget Group, Inc., together with its subsidiaries, provides car and truck rentals, car sharing...",
-            "cur_price": 138.32,
+            "cur_price": 137.71,
             "score_raw": 67,
             "score_100": 67,
             "squeeze_level": "⚡ HIGH",
@@ -20,8 +20,8 @@
             "meta": {
                 "float_m": 14.2,
                 "short_pct": 44.4,
-                "vol_spike": 0.66,
-                "rsi": 61.5,
+                "vol_spike": 0.77,
+                "rsi": 60.5,
                 "short_ratio": 9.3,
                 "short_str": "44.4%",
                 "float_str": "14.2M",
@@ -32,7 +32,7 @@
                 "above_ma50": true,
                 "ma20_up": true,
                 "breakout20": false,
-                "dist_ma20": 4.66
+                "dist_ma20": 3.8
             }
         },
         {
@@ -40,7 +40,7 @@
             "name": "Groupon, Inc.",
             "code": "GRPN",
             "company_summary": "Groupon, Inc. operates a marketplace that connects consumers to merchants by offering goods and serv...",
-            "cur_price": 10.33,
+            "cur_price": 10.29,
             "score_raw": 66,
             "score_100": 66,
             "squeeze_level": "⚡ HIGH",
@@ -53,8 +53,8 @@
             "meta": {
                 "float_m": 17.8,
                 "short_pct": 53.8,
-                "vol_spike": 0.63,
-                "rsi": 33.4,
+                "vol_spike": 0.77,
+                "rsi": 33.3,
                 "short_ratio": 10.1,
                 "short_str": "53.8%",
                 "float_str": "17.8M",
@@ -65,44 +65,11 @@
                 "above_ma50": false,
                 "ma20_up": false,
                 "breakout20": false,
-                "dist_ma20": -9.29
+                "dist_ma20": -7.21
             }
         },
         {
             "rank": 3,
-            "name": "Ocugen, Inc.",
-            "code": "OCGN",
-            "company_summary": "Ocugen, Inc., a biopharmaceutical company, focuses on discovering, developing, and commercializing n...",
-            "cur_price": 1.16,
-            "score_raw": 53,
-            "score_100": 53,
-            "squeeze_level": "📈 MEDIUM",
-            "score_detail": {
-                "공매도강도": 31,
-                "거래량급증": 7,
-                "유통주희소": 5,
-                "커버소요일": 10
-            },
-            "meta": {
-                "float_m": 334.5,
-                "short_pct": 33.1,
-                "vol_spike": 1.4,
-                "rsi": 69.7,
-                "short_ratio": 15.5,
-                "short_str": "33.1%",
-                "float_str": "334.5M",
-                "setup_pass": true,
-                "price_confirm": true,
-                "buy_candidate": true,
-                "above_ma20": true,
-                "above_ma50": true,
-                "ma20_up": true,
-                "breakout20": true,
-                "dist_ma20": 34.09
-            }
-        },
-        {
-            "rank": 4,
             "name": "Hertz Global Holdings, Inc",
             "code": "HTZ",
             "company_summary": "Hertz Global Holdings, Inc. operates as a vehicle rental company. It operates through two segments: ...",
@@ -119,7 +86,7 @@
             "meta": {
                 "float_m": 171.6,
                 "short_pct": 68.3,
-                "vol_spike": 0.97,
+                "vol_spike": 0.99,
                 "rsi": 28.5,
                 "short_ratio": 5.1,
                 "short_str": "68.3%",
@@ -131,7 +98,40 @@
                 "above_ma50": false,
                 "ma20_up": false,
                 "breakout20": false,
-                "dist_ma20": -24.72
+                "dist_ma20": -22.58
+            }
+        },
+        {
+            "rank": 4,
+            "name": "Ocugen, Inc.",
+            "code": "OCGN",
+            "company_summary": "Ocugen, Inc., a biopharmaceutical company, focuses on discovering, developing, and commercializing n...",
+            "cur_price": 1.07,
+            "score_raw": 46,
+            "score_100": 46,
+            "squeeze_level": "📈 MEDIUM",
+            "score_detail": {
+                "공매도강도": 31,
+                "거래량급증": 0,
+                "유통주희소": 5,
+                "커버소요일": 10
+            },
+            "meta": {
+                "float_m": 334.5,
+                "short_pct": 33.1,
+                "vol_spike": 0.72,
+                "rsi": 62.1,
+                "short_ratio": 15.5,
+                "short_str": "33.1%",
+                "float_str": "334.5M",
+                "setup_pass": false,
+                "price_confirm": true,
+                "buy_candidate": false,
+                "above_ma20": true,
+                "above_ma50": true,
+                "ma20_up": true,
+                "breakout20": false,
+                "dist_ma20": 22.99
             }
         },
         {
@@ -139,21 +139,21 @@
             "name": "C3.ai, Inc.",
             "code": "AI",
             "company_summary": "C3.ai, Inc. operates as an enterprise artificial intelligence application software company in North ...",
-            "cur_price": 6.1,
-            "score_raw": 49,
-            "score_100": 49,
+            "cur_price": 5.85,
+            "score_raw": 45,
+            "score_100": 45,
             "squeeze_level": "📈 MEDIUM",
             "score_detail": {
                 "공매도강도": 24,
-                "거래량급증": 10,
+                "거래량급증": 6,
                 "유통주희소": 5,
                 "커버소요일": 10
             },
             "meta": {
                 "float_m": 144.7,
                 "short_pct": 26.7,
-                "vol_spike": 2.03,
-                "rsi": 23.5,
+                "vol_spike": 1.26,
+                "rsi": 22.8,
                 "short_ratio": 8.8,
                 "short_str": "26.7%",
                 "float_str": "144.7M",
@@ -164,7 +164,7 @@
                 "above_ma50": false,
                 "ma20_up": false,
                 "breakout20": false,
-                "dist_ma20": -39.6
+                "dist_ma20": -40.26
             }
         }
     ],
@@ -173,33 +173,33 @@
     "regime_info": {
         "regime": "RISK_OFF",
         "regime_label": "위험회피 OFF",
-        "base_date": "20261208",
+        "base_date": "20261209",
         "nasdaq": {
             "symbol": "^IXIC",
             "state": "BEAR",
-            "close": 23826.04,
-            "ma20": 24417.25,
-            "ma50": 25631.34,
-            "ret5": -3.93,
-            "ret20": -5.65,
-            "dist_ma20": -2.42,
-            "ma20_slope": -0.52
+            "close": 24026.11,
+            "ma20": 24355.9,
+            "ma50": 25575.45,
+            "ret5": -2.69,
+            "ret20": -4.15,
+            "dist_ma20": -1.35,
+            "ma20_slope": -0.63
         },
         "russell": {
             "symbol": "^RUT",
             "state": "BEAR",
-            "close": 2725.26,
-            "ma20": 2743.92,
-            "ma50": 2774.34,
-            "ret5": -1.48,
-            "ret20": -4.07,
-            "dist_ma20": -0.68,
-            "ma20_slope": -0.17
+            "close": 2716.49,
+            "ma20": 2737.7,
+            "ma50": 2772.32,
+            "ret5": -2.33,
+            "ret20": -3.72,
+            "dist_ma20": -0.77,
+            "ma20_slope": -0.34
         },
         "vix": {
             "state": "STABLE",
-            "close": 23.26,
-            "chg": 7.34
+            "close": 21.83,
+            "chg": -6.15
         }
     },
     "strategy_used": [
@@ -211,5 +211,5 @@
     "total_candidates": 0,
     "total_watch": 5,
     "total_screened": 29,
-    "base_date": "20261208"
+    "base_date": "20261209"
 }

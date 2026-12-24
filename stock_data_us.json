@@ -7,7 +7,7 @@
             "name": "Avis Budget Group, Inc.",
             "code": "CAR",
             "company_summary": "Avis Budget Group, Inc., together with its subsidiaries, provides car and truck rentals, car sharing...",
-            "cur_price": 0.0,
+            "cur_price": 141.21,
             "score_raw": 67,
             "score_100": 67,
             "squeeze_level": "⚡ HIGH",
@@ -20,19 +20,19 @@
             "meta": {
                 "float_m": 14.3,
                 "short_pct": 43.4,
-                "vol_spike": 0.72,
-                "rsi": 65.2,
+                "vol_spike": 0.82,
+                "rsi": 56.4,
                 "short_ratio": 8.6,
                 "short_str": "43.4%",
                 "float_str": "14.3M",
                 "setup_pass": false,
-                "price_confirm": false,
+                "price_confirm": true,
                 "buy_candidate": false,
-                "above_ma20": false,
-                "above_ma50": false,
-                "ma20_up": false,
+                "above_ma20": true,
+                "above_ma50": true,
+                "ma20_up": true,
                 "breakout20": false,
-                "dist_ma20": 0.0
+                "dist_ma20": 0.85
             }
         },
         {
@@ -40,7 +40,7 @@
             "name": "Groupon, Inc.",
             "code": "GRPN",
             "company_summary": "Groupon, Inc. operates a marketplace that connects consumers to merchants by offering goods and serv...",
-            "cur_price": 0.0,
+            "cur_price": 13.52,
             "score_raw": 66,
             "score_100": 66,
             "squeeze_level": "⚡ HIGH",
@@ -53,19 +53,19 @@
             "meta": {
                 "float_m": 17.7,
                 "short_pct": 60.0,
-                "vol_spike": 0.79,
-                "rsi": 61.5,
+                "vol_spike": 0.71,
+                "rsi": 60.9,
                 "short_ratio": 8.3,
                 "short_str": "60.0%",
                 "float_str": "17.7M",
                 "setup_pass": false,
-                "price_confirm": false,
+                "price_confirm": true,
                 "buy_candidate": false,
-                "above_ma20": false,
-                "above_ma50": false,
-                "ma20_up": false,
+                "above_ma20": true,
+                "above_ma50": true,
+                "ma20_up": true,
                 "breakout20": false,
-                "dist_ma20": 0.0
+                "dist_ma20": 17.29
             }
         },
         {
@@ -74,20 +74,20 @@
             "code": "HTZ",
             "company_summary": "Hertz Global Holdings, Inc. operates as a vehicle rental company. It operates through two segments: ...",
             "cur_price": 0.0,
-            "score_raw": 58,
-            "score_100": 58,
+            "score_raw": 59,
+            "score_100": 59,
             "squeeze_level": "⚡ HIGH",
             "score_detail": {
                 "공매도강도": 40,
-                "거래량급증": 5,
+                "거래량급증": 6,
                 "유통주희소": 5,
                 "커버소요일": 8
             },
             "meta": {
                 "float_m": 171.6,
                 "short_pct": 67.1,
-                "vol_spike": 1.04,
-                "rsi": 38.6,
+                "vol_spike": 1.22,
+                "rsi": 34.8,
                 "short_ratio": 5.6,
                 "short_str": "67.1%",
                 "float_str": "171.6M",
@@ -119,8 +119,8 @@
             "meta": {
                 "float_m": 334.5,
                 "short_pct": 33.2,
-                "vol_spike": 0.41,
-                "rsi": 44.9,
+                "vol_spike": 0.34,
+                "rsi": 46.1,
                 "short_ratio": 13.4,
                 "short_str": "33.2%",
                 "float_str": "334.5M",
@@ -136,28 +136,28 @@
         },
         {
             "rank": 5,
-            "name": "Novavax, Inc.",
-            "code": "NVAX",
-            "company_summary": "Novavax, Inc., a biotechnology company, engages in the discovery, development, and commercialization...",
+            "name": "Upstart Holdings, Inc.",
+            "code": "UPST",
+            "company_summary": "Upstart Holdings, Inc., together with its subsidiaries, operates a cloud-based artificial intelligen...",
             "cur_price": 0.0,
             "score_raw": 45,
             "score_100": 45,
             "squeeze_level": "📈 MEDIUM",
             "score_detail": {
-                "공매도강도": 30,
-                "거래량급증": 0,
-                "유통주희소": 5,
-                "커버소요일": 10
+                "공매도강도": 29,
+                "거래량급증": 5,
+                "유통주희소": 3,
+                "커버소요일": 7
             },
             "meta": {
-                "float_m": 146.3,
-                "short_pct": 32.0,
-                "vol_spike": 0.77,
-                "rsi": 42.7,
-                "short_ratio": 10.0,
-                "short_str": "32.0%",
-                "float_str": "146.3M",
-                "setup_pass": false,
+                "float_m": 84.9,
+                "short_pct": 30.9,
+                "vol_spike": 1.06,
+                "rsi": 52.0,
+                "short_ratio": 4.9,
+                "short_str": "30.9%",
+                "float_str": "84.9M",
+                "setup_pass": true,
                 "price_confirm": false,
                 "buy_candidate": false,
                 "above_ma20": false,
@@ -168,38 +168,38 @@
             }
         }
     ],
-    "market_regime": "NEUTRAL",
-    "market_regime_label": "중립/선별장",
+    "market_regime": "RISK_ON",
+    "market_regime_label": "위험선호 ON",
     "regime_info": {
-        "regime": "NEUTRAL",
-        "regime_label": "중립/선별장",
-        "base_date": "20261223",
+        "regime": "RISK_ON",
+        "regime_label": "위험선호 ON",
+        "base_date": "20261224",
         "nasdaq": {
             "symbol": "^IXIC",
-            "state": "BOX",
-            "close": 24745.98,
-            "ma20": 24107.5,
-            "ma50": 24931.02,
-            "ret5": 5.53,
-            "ret20": 4.27,
-            "dist_ma20": 2.65,
-            "ma20_slope": 0.85
+            "state": "BULL",
+            "close": 25028.96,
+            "ma20": 24172.27,
+            "ma50": 24887.52,
+            "ret5": 2.49,
+            "ret20": 6.12,
+            "dist_ma20": 3.54,
+            "ma20_slope": 1.12
         },
         "russell": {
             "symbol": "^RUT",
             "state": "BOX",
-            "close": 2676.87,
-            "ma20": 2700.29,
-            "ma50": 2741.6,
-            "ret5": 2.69,
-            "ret20": -0.3,
-            "dist_ma20": -0.87,
-            "ma20_slope": 0.2
+            "close": 2688.78,
+            "ma20": 2700.48,
+            "ma50": 2739.7,
+            "ret5": 0.78,
+            "ret20": -0.57,
+            "dist_ma20": -0.43,
+            "ma20_slope": 0.29
         },
         "vix": {
             "state": "STABLE",
-            "close": 17.35,
-            "chg": 2.06
+            "close": 15.68,
+            "chg": -9.63
         }
     },
     "strategy_used": [
@@ -211,5 +211,5 @@
     "total_candidates": 0,
     "total_watch": 5,
     "total_screened": 29,
-    "base_date": "20261223"
+    "base_date": "20261224"
 }
